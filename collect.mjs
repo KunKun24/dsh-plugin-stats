@@ -3,6 +3,7 @@
 // Writes shields.io endpoint badges + a dated snapshot + SUMMARY.md, then exits.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const TOKEN = process.env.GITHUB_TOKEN || fs.readFileSync('/root/.dsh/github-token', 'utf8').trim();
 const OWNER = 'KunKun24';
@@ -11,7 +12,7 @@ const REPOS = [
   'dsh-ghost-input', 'dsh-sidebar-editor', 'dsh-forum',
   'tg-bot-security-auditor', 'autonomous-dev-security-auditor-skills',
 ];
-const ROOT = path.dirname(new URL(import.meta.url).pathname);
+const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const BADGES = path.join(ROOT, 'badges');
 const HIST = path.join(ROOT, 'history');
 fs.mkdirSync(BADGES, { recursive: true });

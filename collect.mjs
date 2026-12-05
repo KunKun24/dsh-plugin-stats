@@ -68,7 +68,7 @@ for (const repo of REPOS) {
   console.log(`${repo.padEnd(38)} ${String(ver).padStart(6)} ${String(floating).padStart(6)} ${String(all).padStart(6)}  ★${stars}`);
 }
 
-fs.writeFileSync(path.join(BADGES, '_total.json'), JSON.stringify({
+fs.writeFileSync(path.join(BADGES, 'total.json'), JSON.stringify({
   schemaVersion: 1, label: 'total downloads', message: human(totalAll), color: 'brightgreen',
 }) + '\n');
 

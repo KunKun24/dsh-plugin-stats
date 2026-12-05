@@ -1,34 +1,34 @@
 {
-  "generatedAt": "2026-12-05T12:11:48.161Z",
+  "generatedAt": "2026-12-05T12:15:03.646Z",
   "repos": {
     "dsh-until-done": {
       "versioned": 1050,
-      "floating": 290,
-      "total": 1340,
+      "floating": 291,
+      "total": 1341,
       "stars": 2,
       "clones14d": 95,
       "clonesUnique14d": 56
     },
     "dsh-global-prompt": {
       "versioned": 850,
-      "floating": 117,
-      "total": 967,
+      "floating": 119,
+      "total": 969,
       "stars": 1,
       "clones14d": 74,
       "clonesUnique14d": 42
     },
     "dsh-enter-newline": {
       "versioned": 699,
-      "floating": 120,
-      "total": 819,
+      "floating": 121,
+      "total": 820,
       "stars": 1,
       "clones14d": 100,
       "clonesUnique14d": 55
     },
     "dsh-fold-delete": {
       "versioned": 583,
-      "floating": 53,
-      "total": 636,
+      "floating": 54,
+      "total": 637,
       "stars": 2,
       "clones14d": 134,
       "clonesUnique14d": 66
@@ -76,7 +76,7 @@
   },
   "totals": {
     "versioned": 3298,
-    "floating": 786,
-    "total": 4084
+    "floating": 791,
+    "total": 4089
   }
 }

@@ -1,0 +1,82 @@
+{
+  "generatedAt": "2026-12-10T01:15:01.293Z",
+  "repos": {
+    "dsh-until-done": {
+      "versioned": 1131,
+      "floating": 415,
+      "total": 1546,
+      "stars": 2,
+      "clones14d": 121,
+      "clonesUnique14d": 59
+    },
+    "dsh-global-prompt": {
+      "versioned": 908,
+      "floating": 280,
+      "total": 1188,
+      "stars": 1,
+      "clones14d": 120,
+      "clonesUnique14d": 63
+    },
+    "dsh-enter-newline": {
+      "versioned": 746,
+      "floating": 278,
+      "total": 1024,
+      "stars": 1,
+      "clones14d": 206,
+      "clonesUnique14d": 96
+    },
+    "dsh-fold-delete": {
+      "versioned": 605,
+      "floating": 126,
+      "total": 731,
+      "stars": 2,
+      "clones14d": 172,
+      "clonesUnique14d": 81
+    },
+    "dsh-ghost-input": {
+      "versioned": 95,
+      "floating": 105,
+      "total": 200,
+      "stars": 1,
+      "clones14d": 189,
+      "clonesUnique14d": 98
+    },
+    "dsh-sidebar-editor": {
+      "versioned": 39,
+      "floating": 114,
+      "total": 153,
+      "stars": 1,
+      "clones14d": 187,
+      "clonesUnique14d": 95
+    },
+    "dsh-forum": {
+      "versioned": 4,
+      "floating": 4,
+      "total": 8,
+      "stars": 1,
+      "clones14d": 148,
+      "clonesUnique14d": 82
+    },
+    "tg-bot-security-auditor": {
+      "versioned": 1,
+      "floating": 150,
+      "total": 151,
+      "stars": 1,
+      "clones14d": 148,
+      "clonesUnique14d": 82
+    },
+    "autonomous-dev-security-auditor-skills": {
+      "versioned": 1,
+      "floating": 1,
+      "total": 2,
+      "stars": 1,
+      "clones14d": 117,
+      "clonesUnique14d": 70
+    }
+  },
+  "totals": {
+    "versioned": 3530,
+    "floating": 1473,
+    "total": 5003
+  }
+}

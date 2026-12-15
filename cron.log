@@ -105,3 +105,15 @@ tg-bot-security-auditor                     1    211    212  ★1
 autonomous-dev-security-auditor-skills      1      1      2  ★1
 
 TOTAL versioned=3673 floating=2167 all=5840
+pushed 2026-12-14T01:15:15Z
+dsh-until-done                           1217    571   1788  ★2
+dsh-global-prompt                         955    549   1504  ★1
+dsh-enter-newline                         777    438   1215  ★1
+dsh-fold-delete                           617    197    814  ★2
+dsh-ghost-input                            95    176    271  ★1
+dsh-sidebar-editor                         39    188    227  ★1
+dsh-forum                                   4      4      8  ★1
+tg-bot-security-auditor                     1    222    223  ★1
+autonomous-dev-security-auditor-skills      1      1      2  ★1
+
+TOTAL versioned=3706 floating=2346 all=6052
